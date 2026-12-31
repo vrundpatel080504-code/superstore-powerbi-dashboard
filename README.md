@@ -16,7 +16,6 @@ Technology drives the most profit ($145.45K), while heavy discounts push sub-cat
 Power BI Desktop, custom DAX measures, synced slicers (Region, State, City), and a Page Navigator.
 
 ## Screenshots
-## Screenshots
 ![Page 1](Screenshot%202027-01-01%20023133.png)
 ![Page 2](Screenshot%202027-01-01%20023147.png)
 ![Page 3](Screenshot%202027-01-01%20023158.png)
